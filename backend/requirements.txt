@@ -1,0 +1,7 @@
+FastAPI
+uvicorn
+tensorflow
+mediapipe
+websockets
+python-socketio
+pydantic

@@ -1,0 +1,38 @@
+{
+  "name": "sign-language-comm",
+  "version": "1.0.0",
+  "description": "A lightweight, browser-based real-time bidirectional sign language communication system.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "test": "jest"
+  },
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "@tensorflow/tfjs": "^3.8.0",
+    "webrtc-adapter": "^8.2.0"
+  },
+  "devDependencies": {
+    "webpack": "^5.64.4",
+    "webpack-cli": "^4.9.1",
+    "webpack-dev-server": "^3.11.2",
+    "babel-loader": "^8.2.3",
+    "@babel/core": "^7.16.0",
+    "@babel/preset-env": "^7.16.0",
+    "@babel/preset-react": "^7.16.0",
+    "css-loader": "^6.5.1",
+    "style-loader": "^3.3.1",
+    "jest": "^27.0.6"
+  },
+  "keywords": [
+    "sign language",
+    "communication",
+    "webRTC",
+    "tensorflow",
+    "mediapipe"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
